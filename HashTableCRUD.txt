@@ -1,0 +1,19 @@
+import java.util.*;
+class HashTableCRUD
+{
+	public static void main(String args[])
+	{
+		HashTable<Integer,String> ht=new HashTable<>();
+		ht.put(1,"Java");
+		ht.put(2,"C");
+		ht.put(3,"C++");
+		for(HashTree.Entry<Integer,String> entry : ht.entrySet())
+		{
+			System.out.println(entry.getKey()+"---->"+entry.getValue());
+		}
+		ht.put(2,"Python");
+		System.out.println("After updating key 2"+ht.get(2));
+		ht.remove(1);
+		System.out.println(ht);
+	}
+}
